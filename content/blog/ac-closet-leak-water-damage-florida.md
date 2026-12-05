@@ -2,7 +2,7 @@
 title: "Water at the Bottom of Your AC Closet: What It Means and What to Check"
 seotitle: "AC Closet Leaking? What Water Under Your Air Handler Means | Pure Shield"
 description: "Water or a stain at the bottom of your AC closet usually means a clogged condensate line. What it does to the wall and floor, a 2-minute monthly check, and when to call."
-date: 2026-11-15
+date: 2026-12-04
 heroimg: "/images/boca-ac-closet-1.jpg"
 heroalt: "Air handler in a hall closet on a raised platform, with water staining and debris at its base"
 lead: "Water at the bottom of an AC closet is almost always the condensate line. It's a slow leak, so it rarely looks urgent, and that's why it does more damage than most people expect."

@@ -1,12 +1,13 @@
-{{/* Hero board. dict: h1 (html allowed) h1class variant sub img1 alt1 [img2 alt2] */}}
+{{/* Hero board. dict: h1 (html allowed) h1class variant sub img1 alt1 [img2 alt2] [rotate: slice of (dict src alt), shown after img1 in a slow crossfade] */}}
 <!-- hero: two-by-two board -->
 <section class="b-hero{{ with .variant }} b-hero--{{ . }}{{ end }}" aria-labelledby="hero-title">
   <div class="t t-paper h-title{{ with .h1class }} {{ . }}{{ end }}">
     <h1 id="hero-title" data-rise>{{ .h1 | safeHTML }}</h1>
     <p class="h-sub" data-rise>{{ .sub }}</p>
   </div>
-  <figure class="t t-photo h-ph1 shutter">
+  <figure class="t t-photo h-ph1 shutter{{ with .rotate }} h-rot h-rot-{{ len . }}{{ end }}">
     <img src="{{ partial "rimg.html" (dict "src" .img1 "w" 1100) }}" alt="{{ .alt1 }}" fetchpriority="high">
+    {{ range .rotate }}<img class="h-rot-i" src="{{ partial "rimg.html" (dict "src" .src "w" 1100) }}" alt="{{ .alt }}">{{ end }}
   </figure>
   {{ with .img2 }}<figure class="t t-photo h-ph2">
     <img src="{{ partial "rimg.html" (dict "src" . "w" 1300) }}" alt="{{ $.alt2 }}">

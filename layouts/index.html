@@ -47,6 +47,11 @@
 {{ partial "board/hero.html" (dict "h1" "Mold and water damage in Boca Raton, handled."
   "sub" "Mold and water damage restoration in Boca Raton and across Palm Beach and Broward. You deal with the owners, Ryan and Jon, from the first call to the final walkthrough."
   "img1" "/images/hero-1.jpg" "alt1" "Heavy mold growth across a wall before remediation"
+  "rotate" (slice
+    (dict "src" "/images/weston-garage-containment.jpg" "alt" "Plastic containment wall with a zipper door sealing off a Weston garage, with the floor taped and protected")
+    (dict "src" "/images/parkland-ceiling-mold-hero.jpg" "alt" "Ceiling opened up to the framing and ductwork after a hidden attic leak in a Parkland home")
+    (dict "src" "/images/boca-home-mold-3.jpg" "alt" "Technician holding a cut-out piece of drywall with mold growth on the back side")
+  )
   "img2" "/images/coral-springs-drying-1.jpg" "alt2" "Room sealed off with plastic containment, drying equipment running inside, in a Coral Springs home") }}
 
 <!-- credentials: one photograph cut across tiles -->
@@ -142,8 +147,8 @@
   </div>
   <div class="ow">
     <figure class="ow-ph">
-      <img src="{{ partial "rimg.html" (dict "src" "/images/pompano-containment-hero.jpg" "w" 1400) }}" alt="Floor-to-ceiling containment in the dining room of a Pompano Beach home" loading="lazy">
-      <figcaption>In this Pompano Beach home we sealed the work area floor to ceiling, so the rest of the house stayed exactly as we found it.</figcaption>
+      <div class="ow-split"><img src="{{ partial "rimg.html" (dict "src" "/images/weston-garage-ceiling-mold.jpg" "w" 900) }}" alt="Technician in a respirator on a ladder working on the exposed framing of an opened garage ceiling in a Weston home" loading="lazy"><img src="{{ partial "rimg.html" (dict "src" "/images/crew-cutting-ceiling-mirrored.jpg" "w" 900) }}" alt="Technician in a protective suit and full-face respirator cutting out a stained ceiling inside plastic containment" loading="lazy"></div>
+      <figcaption>Our crew at work: opening up a roof-leak ceiling in Weston, and cutting out a stained ceiling inside the plastic.</figcaption>
     </figure>
     <div class="ow-side">
       <div class="t t-navy ow-towns" id="areas">

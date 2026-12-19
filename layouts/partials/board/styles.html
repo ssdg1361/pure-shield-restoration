@@ -47,6 +47,18 @@
 .h-pair{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
 .h-call{justify-content:space-between}
 .h-ph2 img{object-position:50% 40%}
+/* homepage hero: img1 stays underneath; the rotate photos fade over it in turn, 6s each */
+.h-rot{position:relative}
+.h-rot .h-rot-i{position:absolute;inset:0;opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .h-rot-4 .h-rot-i{animation:hrot4 24s infinite}
+  .h-rot-4 .h-rot-i:nth-of-type(2){animation-delay:6s}
+  .h-rot-4 .h-rot-i:nth-of-type(3){animation-delay:12s}
+  .h-rot-4 .h-rot-i:nth-of-type(4){animation-delay:18s}
+}
+@keyframes hrot4{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
+/* owners section: two photos side by side */
+.ow-split{display:grid;grid-template-columns:1fr 1fr;gap:6px;height:100%}
 
 /* ---- credentials mosaic ---- */
 .mz{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gap)}

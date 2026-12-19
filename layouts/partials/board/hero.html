@@ -5,7 +5,7 @@
     <h1 id="hero-title" data-rise>{{ .h1 | safeHTML }}</h1>
     <p class="h-sub" data-rise>{{ .sub }}</p>
   </div>
-  <figure class="t t-photo h-ph1 shutter{{ with .rotate }} h-rot h-rot-{{ len . }}{{ end }}">
+  <figure class="t t-photo h-ph1 shutter{{ with .rotate }} h-rot h-rot-{{ add (len .) 1 }}{{ end }}">
     <img src="{{ partial "rimg.html" (dict "src" .img1 "w" 1100) }}" alt="{{ .alt1 }}" fetchpriority="high">
     {{ range .rotate }}<img class="h-rot-i" src="{{ partial "rimg.html" (dict "src" .src "w" 1100) }}" alt="{{ .alt }}">{{ end }}
   </figure>
